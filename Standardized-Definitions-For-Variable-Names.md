@@ -16,7 +16,8 @@ E.g., `client` can also have an alias of `petitioner`.
 ## Common Actors: variable names for various parties or people who might be named in an interview
 
 Some common actors might be both singular or plural. Your template (and interview) should handle both situations with
-an if/else statement.
+an if/else statement. Actors might be Individuals, Organizations, or just generic Persons (which relates mostly to
+whether they have a first/last name or not). It's a good practice to write your interview to work with all forms of legal persons.
 
 * `client`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `clients`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Individuals](https://docassemble.org/docs/objects.html#Individual)

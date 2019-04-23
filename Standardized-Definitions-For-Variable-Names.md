@@ -54,6 +54,11 @@ These attributes would commonly be attached to an actor. e.g., `client.jobs`, et
 * `occupation`: text _Question: is this better captured as an attribute of a job?_
 * `is_disabled`: yesno
 * `disability`: text
+* `gender`: choices
+* `email`: email
+* `marital_status`: choices
+* `birthdate`: date
+
 
 ### Attributes related to income
 * incomes: [IncomeList](https://github.com/GBLS/docassemble-income)
@@ -77,4 +82,4 @@ These attributes would commonly be attached to an actor. e.g., `client.jobs`, et
 * `interrogatories`: list of discovery interrogatories
 * `document_requests`: list of discovery document requests
 * `admissions`: list of discovery requests for admission
-* `pleadings`: list of different types of pleading documents that may appear in the case
+* `pleadings`: list of different types of pleading documents that may appear in the case _Or am I misreading the [basic-questions.yml](https://github.com/jhpyle/docassemble/blob/master/docassemble_base/docassemble/base/data/questions/basic-questions.yml) file and this is actually a different kind of object as a whole that should be split out completely._

@@ -19,6 +19,7 @@ Some common actors might be both singular or plural. Your template (and intervie
 an if/else statement. Actors might be Individuals, Organizations, or just generic Persons (which relates mostly to
 whether they have a first/last name or not). It's a good practice to write your interview to work with all forms of legal persons.
 
+* `applicant`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `client`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `clients`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Individuals](https://docassemble.org/docs/objects.html#Individual)
 * `spouse`: [Individual](https://docassemble.org/docs/objects.html#Individual)
@@ -29,14 +30,16 @@ whether they have a first/last name or not). It's a good practice to write your 
 * `advocate`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `judge`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `hearing_officer`: [Individual](https://docassemble.org/docs/objects.html#Individual)
-* `plaintiff`: Person
+* `plaintiff`: [Person](https://docassemble.org/docs/objects.html#Person)
 * `plaintiffs`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Persons](https://docassemble.org/docs/objects.html#Person)
-* `defendant`: Person
+* `defendant`: [Person](https://docassemble.org/docs/objects.html#Person)
 * `defendants`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Persons](https://docassemble.org/docs/objects.html#Person)
-* `petitioner`: Person
+* `petitioner`: [Person](https://docassemble.org/docs/objects.html#Person)
 * `petitioners`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Persons](https://docassemble.org/docs/objects.html#Person)
-* `respondent`: Person
+* `respondent`: [Person](https://docassemble.org/docs/objects.html#Person)
 * `respondents`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Persons](https://docassemble.org/docs/objects.html#Person)
+* `parent`: [Individual](https://docassemble.org/docs/objects.html#Individual)
+* `employer`: [Person](https://docassemble.org/docs/objects.html#Person)
 
 ## Business actors
 * `officers`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Individuals]
@@ -44,6 +47,15 @@ whether they have a first/last name or not). It's a good practice to write your 
 
 ## Attributes: information that you might gather about an actor
 These attributes would commonly be attached to an actor. e.g., `client.jobs`, etc.
+### Attributes related to the individual
+* `ssn`: text
+* `is_employed`: yesno
+* `is_veteran`: yesno
+* `occupation`: text _Question: is this better captured as an attribute of a job?_
+* `is_disabled`: yesno
+* `disability`: text
+
+### Attributes related to income
 * incomes: [IncomeList](https://github.com/GBLS/docassemble-income)
 * jobs: [JobList](https://github.com/GBLS/docassemble-income)
 * vehicles: [VehicleList](https://github.com/GBLS/docassemble-income)

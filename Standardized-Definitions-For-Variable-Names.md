@@ -77,3 +77,4 @@ These attributes would commonly be attached to an actor. e.g., `client.jobs`, et
 * `interrogatories`: list of discovery interrogatories
 * `document_requests`: list of discovery document requests
 * `admissions`: list of discovery requests for admission
+* `pleadings`: list of different types of pleading documents that may appear in the case

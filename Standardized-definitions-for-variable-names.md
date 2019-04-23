@@ -1,5 +1,3 @@
-# Standardized definitions for variable names
-
 The point of this list is to allow you to use interview questions someone else wrote 
 and design shareable interviews that require the minimum of adaptation. If you choose the
 names and object types listed below, your interview should be maximally compatible.

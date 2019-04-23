@@ -6,7 +6,8 @@ names and object types listed below, your interview should be maximally compatib
 
 ## Actors: variable names for various parties or people who might be named in an interview
 
-Some common actors might be both singular or plural
+Some common actors might be both singular or plural. Your template (and interview) should handle both situations with
+an if/else statement.
 
 * `client`: Individual
 * `clients`: DAList of Individuals
@@ -15,7 +16,9 @@ Some common actors might be both singular or plural
 * `children`: DAList of Individuals
 * `adverse_party`: Person
 * `adverse_parties`: DAList of Persons
+* `advocate`: Individual
 * `judge`: Individual
+* `hearing_officer`: Individual
 
 ## Entities: non-person entities that might be named in an interview
 

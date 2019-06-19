@@ -61,12 +61,12 @@ These attributes would commonly be attached to an actor. e.g., `client.jobs`, et
 
 
 ### Attributes related to income
-* incomes: [IncomeList](https://github.com/GBLS/docassemble-income)
-* jobs: [JobList](https://github.com/GBLS/docassemble-income)
-* vehicles: [VehicleList](https://github.com/GBLS/docassemble-income)
-* real_estate: [IncomeList](https://github.com/GBLS/docassemble-income)
-* assets: [IncomeList](https://github.com/GBLS/docassemble-income)
-* expenses: [IncomeList](https://github.com/GBLS/docassemble-income)
+* `incomes`: [IncomeList](https://github.com/GBLS/docassemble-income)
+* `jobs`: [JobList](https://github.com/GBLS/docassemble-income)
+* `vehicles`: [VehicleList](https://github.com/GBLS/docassemble-income)
+* `real_estate`: [IncomeList](https://github.com/GBLS/docassemble-income)
+* `assets`: [IncomeList](https://github.com/GBLS/docassemble-income)
+* `expenses`: [IncomeList](https://github.com/GBLS/docassemble-income)
 
 ## Entities: non-person entities that might be named in an interview
 

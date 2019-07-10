@@ -23,6 +23,7 @@ whether they have a first/last name or not). It's a good practice to write your 
 * `client`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `clients`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Individuals](https://docassemble.org/docs/objects.html#Individual)
 * `spouse`: [Individual](https://docassemble.org/docs/objects.html#Individual)
+* `guardian`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `household`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Individuals](https://docassemble.org/docs/objects.html#Individual)
 * `children`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Individuals](https://docassemble.org/docs/objects.html#Individual)
 * `adverse_party`: [Person](https://docassemble.org/docs/objects.html#Person)

@@ -16,8 +16,14 @@ Each question in the interview file should have an `id` tag. Use `id` tags for m
 A "welcome" splash screen is a good best practice while developing an interview (it will help with performance of the playground variable list). It's also a useful orientation for most interviews, except very short ones aimed at advocates who don't need orientation to the tool.
 ## Use `subquestion` for longer text, `question` for headings/titles
 Your users are likely to skip through content to find the key information they need. Use `question`/`subquestion` specifiers consistently to guide users to important information. Typically the `question` field will be a heading, and the `subquestion` will have explanatory text. Keep this text as short as is clear and readable.
+## Make each field answerable without the explanatory text
+Users will skip your explanation text whenever they can. Make sure the fields have unambiguous labels so they can be answered by most people without reading the `question` or `subquestion` text.
 ## Use one question per field
 Forms often have compound questions (e.g., "Are you over 50 or a veteran?"). There's no excuse to do this in Docassemble. You can easily use a small `code` block to combine multiple questions into one. It's much easier for users to answer one question at a time.
+## Group related questions together
+Group fields about the same basic topic (i.e., a user's first and last name) on the same screen. Don't go crazy. Avoid adding more fields than can easily be read without scrolling on a standard desktop screen. Probably 3-8 is ideal. There are valid reasons for exceptions.
+
+Group multiple screens so they follow in a logical sequence. E.g., follow-up a question about the user's name with the name of their spouse on the next screen.
 ## Use the right field type to help the user
 * If you have a small number of valid responses, use radio buttons. They are easier to use on a smartphone.
 * If you have a small set of likely responses, either use a combobox or use radio buttons with "other". Not all users will understand comboboxes, so pay attention in user testing.

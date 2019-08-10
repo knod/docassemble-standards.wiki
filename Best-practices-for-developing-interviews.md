@@ -24,7 +24,7 @@ Forms often have compound questions (e.g., "Are you over 50 or a veteran?"). The
 Group fields about the same basic topic (i.e., a user's first and last name) on the same screen. Don't go crazy. Avoid adding more fields than can easily be read without scrolling on a standard desktop screen. Probably 3-8 is ideal. There are valid reasons for exceptions.
 
 Group multiple screens so they follow in a logical sequence. E.g., follow-up a question about the user's name with the name of their spouse on the next screen.
-## Use the right field type to help the user
-* If you have a small number of valid responses, use radio buttons. They are easier to use on a smartphone.
-* If you have a small set of likely responses, either use a combobox or use radio buttons with "other". Not all users will understand comboboxes, so pay attention in user testing.
+## Use the right input type to help the user enter valid data
+* If you have a small number of valid responses, use radio buttons as opposed to a drop-down menu. Radio buttons are easier to select on a smartphone, and have the advantage of displaying all options at once which helps the use select the best answer. Dropdowns are appropriate when there is a limited but large set of valid responses (maybe > 8).
+* If you have a small set of likely responses, either use a combobox or use radio buttons with "other" rather than a free text field. Not all users will understand comboboxes, so pay attention in user testing.
 ## Use visuals to enhance, not distract

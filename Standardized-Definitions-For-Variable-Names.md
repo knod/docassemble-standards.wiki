@@ -19,6 +19,7 @@ Some common actors might be both singular or plural. Your template (and intervie
 an if/else statement. Actors might be Individuals, Organizations, or just generic Persons (which relates mostly to
 whether they have a first/last name or not). It's a good practice to write your interview to work with all forms of legal persons.
 
+* `user`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `applicant`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `client`: [Individual](https://docassemble.org/docs/objects.html#Individual)
 * `clients`: [DAList](https://docassemble.org/docs/objects.html#DAList) of [Individuals](https://docassemble.org/docs/objects.html#Individual)
